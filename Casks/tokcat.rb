@@ -1,6 +1,6 @@
 cask "tokcat" do
-  version "0.3.5"
-  sha256 "11b41903595465deb242be42a12ca9c693836ab15a0a07da7751add36a96fb75"
+  version "0.3.6"
+  sha256 "7755e263859e2a2b255441e8d135f08f5b2cad6b8784213a3d4ca2f5c29020b4"
 
   url "https://github.com/handlecusion/tokcat/releases/download/v#{version}/Tokcat_#{version}_universal.dmg"
   name "Tokcat"
